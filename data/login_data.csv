@@ -1,0 +1,11 @@
+username,password,expected result, description,actual result
+tarakastir@gmail.com,Password#1,pass,process manager is logged in,
+tarakk314@gmail.com,Password#1,pass,reviewer is logged in,
+tarakk327@gmail.com,Password#1, fail, invalid inputs,
+tarakk,Password#1,fail,invalid username,
+tarakastir@gmail.com,Password1,fail,invalid password,
+tarakk327@gmail.com, ,fail,empty password
+ ,Password#1,fail,empty username,
+  , , fail,empty inputs
+
+
